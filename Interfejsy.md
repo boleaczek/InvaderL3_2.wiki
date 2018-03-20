@@ -1,32 +1,32 @@
-`IHitBox`
-`int x`
-`int y`
-`int lenght`
-`int height`
-`bool IsHit(IHitBox other)`
+```IHitBox```
+```int x```
+```int y```
+```int lenght```
+```int height```
+```bool IsHit(IHitBox other)```
 
-IEntity
-IHitBox HitBox
-void Draw()
-void Update()
+`IEntity`
+`IHitBox HitBox`
+`void Draw()`
+`void Update()`
 
-IObserver
-Update()
+`IObserver`
+`Update()`
 
-IObserverSubject
-Notify()
+`IObserverSubject`
+`Notify()`
 
-IEnemyFlyweight
-UpdateEnemies()
---------------------------
+`IEnemyFlyweight`
+`UpdateEnemies()`
+`--------------------------`
 
-IBulletFlyweight
-UpdateBullets()
+`IBulletFlyweight`
+`UpdateBullets()`
 
-IPlayer: IEntity, IObserver
-ChangePosition()
+`IPlayer: IEntity, IObserver`
+`ChangePosition()`
 
-IEnemy:IObserver, IEnemyFlyweight
+`IEnemy:IObserver, IEnemyFlyweight`
 
-IBullet: IObserverSubject, IBulletFlyweight
+`IBullet: IObserverSubject, IBulletFlyweight`
 
