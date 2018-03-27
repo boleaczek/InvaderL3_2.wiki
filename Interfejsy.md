@@ -26,7 +26,7 @@
 `IPlayer: IEntity, IObserver`
 `ChangePosition()`
 
-`IEnemy:IObserver, IEnemyFlyweight`
+`IEnemy: IEntity, IObserver, IEnemyFlyweight`
 
-`IBullet: IObserverSubject, IBulletFlyweight`
+`IBullet: IEntity, IObserverSubject, IBulletFlyweight`
 
